@@ -108,4 +108,4 @@ Example:
 
 You can familiarize yourself further with the Response object by viewing the `src/Synful/Response.php` class.
 
-Next: [Running Synful](http://github.com/nathan-fiscaletti/synful)
+Next: [Running Synful](https://github.com/nathan-fiscaletti/synful/wiki/Running-Synful)
