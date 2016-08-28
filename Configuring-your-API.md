@@ -1,5 +1,3 @@
-## Configuring your API
-
 Configuring your Synful API consists of two basic steps. 
 * Setting up `config.ini`
 * Creating your `Request Handlers`
