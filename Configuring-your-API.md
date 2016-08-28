@@ -12,5 +12,5 @@ Each database is defined in the following format.
 
     Database-Name="['Database-Host-Name-Or-IP', 'Database-Username', 'Database-Password', 'Database-Name', Database-Port]"
 
-_This string will later be parsed as JSON. (Please ensure you encapsulate fields with single quotes `'`, and encapsulate the entire database definition in double quotes `"`. This is important for Synful to parse the database definition properly._
+   _This string will later be parsed as JSON. (Please ensure you encapsulate fields with single quotes `'`, and encapsulate the entire database definition in double quotes `"`. This is important for Synful to parse the database definition properly._
 
