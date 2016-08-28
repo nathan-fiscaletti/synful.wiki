@@ -15,20 +15,24 @@ You will immediately notice two things
 
 *The Constructor* 
 
-    public function __construct(){
-        $this->is_public = false;
-    }
+```php
+public function __construct(){
+    $this->is_public = false;
+}
+```
 
 ... and ...
 
 *The `handleRequest` function*
 
-    public function handleRequest(Response &$data, $is_master_request = false){
-        $request_data =& $data->request;
+```php
+public function handleRequest(Response &$data, $is_master_request = false){
+    $request_data =& $data->request;
         
-        // Insert your code here
+    // Insert your code here
 
-    }
+}
+```
 
 Let's go over these.
 
@@ -48,12 +52,14 @@ The `handleRequest` function is used to handle requests sent to the Request Hand
 You can access any data sent from the client via the `$request_data` Request object. 
 To access keys sent by the user, simply treat the object as an array. For example, say this request was sent to the public Request Handler called 'GetUserData': 
 
+```json
     {
         "handler":"GetUserData",
         "request":{
             "id":5
         }
     }
+```
 
 We could then access this data with the following line of code
 
@@ -76,21 +82,27 @@ Let's go over how these three can be used.
 
 Example:
 
+```php
     $data->setRespone('name', 'nathan');
+```
 
 * `$data->setResponses($key_value_array)` - This function will append an array of key/value pairs to the response object.
 
 Example:
 
+```php
     $data->setResponses(['name' => 'nathan', 'age' => 21]);
+```
 
 * `$data->overloadResponse($key_value_array)` - This function will overwrite all key/value pairs in the response object with the key/values stored in the Response object.
 
 Example:
 
+```php
     $data->setResponse('name', 'nathan');
     $data->overloadResponse(['age' => 20, 'hair_color' => 'brown']);
     // The response object no longer has a key/value pair for name
+```
 
 You can familiarize yourself further with the Response object by viewing the `src/Synful/Response.php` class.
 
