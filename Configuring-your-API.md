@@ -8,7 +8,9 @@ To start, let's open up the file labeled `config.ini`. For now we are just going
 #### Configure the `[sql_databases]` section with your MySQL information. 
 Each database is defined in the following format.
 
+```ini
     Database-Name="['Database-Host-Name-Or-IP', 'Database-Username', 'Database-Password', 'Database-Name', Database-Port]"
+```
 
 _This string will later be parsed as JSON. (Please ensure you encapsulate fields with single quotes `'`, and encapsulate the entire database definition in double quotes `"`. This is important for Synful to parse the database definition properly._
 
@@ -25,7 +27,9 @@ Synful has a few handy built in command line parameters that you can use. You ca
 
 Once you're in that directory, run the following command.
 
+```
     php synful.php createhandler=YourHandlerName
+```
 
 Where `YourHandlerName` is the name of your new request handler. 
 
