@@ -16,7 +16,7 @@ _This string will later be parsed as JSON. (Please ensure you encapsulate fields
 
 You can define as many databases as you'd like, Synful will handle connections with each of them seamlessly. This way you can use a single API Instance to manage multiple databases. 
 
-Make sure there is at least one database defined, this will be what Synful uses to store API Keys and other information. Also, you need to make sure that the setting under the `[system]` section called `main_database` is set to the database name of the database in `[sql_databases]` that Synful will be using for this feature. This database should be bare on first run. 
+Make sure there is at least one database defined, this will be what Synful uses to store API Keys and other information. You can change which database is used for this with the `main_database` setting under the `[system]` section. This database should be bare on first run. 
 
 Once your databases are configured, save the file and close out of it.
 
