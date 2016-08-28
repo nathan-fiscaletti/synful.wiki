@@ -59,7 +59,7 @@ We could then access this data with the following line of code
 
     $requested_id = $request_data['id'];
 
-_Note: (Read more on sending requests here: [Sending Request](http://github.com/nathan-fiscaletti/synful))._
+_Note: (Read more on sending requests here: [Sending Requests](http://github.com/nathan-fiscaletti/synful))._
 
 
 **Response Object**
