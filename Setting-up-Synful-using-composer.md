@@ -7,7 +7,10 @@ To do so, follow the steps laid out at <https://getcomposer.org/download/>.
 
 #### Downloading Synful
 Once you have Composer set up on your system, create a new directory to store your copy of Synful.
+
     $ mkdir synful
     $ cd synful/
+
 Run the following command to download the Synful framework.
+
     composer require nafisc/synful
