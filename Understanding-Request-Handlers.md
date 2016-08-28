@@ -1,7 +1,7 @@
 Request handlers are a tool that Synful uses to parse data received from the user and send a response back. 
 
 #### RequestHandler Interface
-Each request handler implements the `RequestHandler` interface. This interface has only one function, and that is `handleRequest`. This function will be automatically called by Synful when the API Request has this Request Handler assigned to it. (See [Sending Requests](http://github.com/nathan-fiscaletti/synful)).
+Each request handler implements the `RequestHandler` interface. This interface has only one function, and that is `handleRequest`. This function will be automatically called by Synful when the API Request has this Request Handler assigned to it. (See [Sending Requests](https://github.com/nathan-fiscaletti/synful/wiki/Sending-Requests)).
 
 
 #### Example Request Handlers
@@ -67,7 +67,7 @@ We could then access this data with the following line of code
     $requested_id = $request_data['id'];
 ```
 
-_Note: (Read more on sending requests here: [Sending Requests](http://github.com/nathan-fiscaletti/synful))._
+_Note: (Read more on sending requests here: [Sending Requests](https://github.com/nathan-fiscaletti/synful/wiki/Sending-Requests))._
 
 
 **Response Object**
