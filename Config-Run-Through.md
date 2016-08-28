@@ -13,7 +13,7 @@
 
 |Setting|Effect|
 |---|---|
-|Database|This section is used for storing database definitions. See [https://github.com/nathan-fiscaletti/synful/wiki/Configuring-your-API](Configuring Your API) for more info.|
+|Database|This section is used for storing database definitions. See [Configuring Your API](https://github.com/nathan-fiscaletti/synful/wiki/Configuring-your-API) for more info.|
 
 
 ## `[files]`
