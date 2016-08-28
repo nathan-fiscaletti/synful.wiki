@@ -7,6 +7,7 @@ Each request handler implements the `RequestHandler` interface. This interface h
 #### Example Request Handlers
 Synful comes packaged with two example Request Handlers. `GetIPExample` and `SqlExample`. It's recommended that you go over these to better learn how Request Handlers operate. 
 
+---
 
 #### Writing your own Request Handler
 After you've created your own Request Handler as documented on the Wiki at [Configuring Your API](https://github.com/nathan-fiscaletti/synful/wiki/Configuring-your-API) you can open it in editor to begin modifying it's logic. 
