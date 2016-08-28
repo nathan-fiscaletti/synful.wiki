@@ -2,7 +2,7 @@
 
 |Setting|Effect|
 |---|---|
-|standalone|Will force the system to run in `Standalone` mode. (Read more at: [Running Synful](http://github.com/nathan-fiscaletti/synful))|
+|standalone|Will force the system to run in `Standalone` mode. (Read more at: [Running Synful](https://github.com/nathan-fiscaletti/synful/wiki/Running-Synful))|
 |ip|The IP Address to run the system on when running in `Standalone` mode.|
 |port|The port to run the system on when running in `Standalone` mode.|
 |multithread|If set to `true`, when running in `Standalone` mode, the system will run with multithread support.|
