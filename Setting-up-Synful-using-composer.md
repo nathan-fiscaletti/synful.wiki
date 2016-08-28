@@ -17,4 +17,4 @@ Run the following command to download the Synful framework.
 
 You should now have a working copy of Synful on your system. 
 
-Next: [Configuring your API](http://github.com/nathan-fiscaletti/synful)
+Next: [Configuring your API](https://github.com/nathan-fiscaletti/synful/wiki/Configuring-your-API)
