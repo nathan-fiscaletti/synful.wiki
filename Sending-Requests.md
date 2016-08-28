@@ -27,4 +27,4 @@ Requests should all be formatted in JSON. There are three major parts to each re
 
 Inside of the `request` field of the JSON Request Data,  you can put any information you want. This is the object that get's deserialized and sent to the Request Handler defined to be processed. 
 
-_Note: When using a public request handler, the `key` field is not required.
+_Note: When using a public request handler, the `key` field is not required._
