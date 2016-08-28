@@ -7,12 +7,16 @@ To do so, follow the steps laid out at <https://getcomposer.org/download/>.
 #### Downloading Synful
 Once you have Composer set up on your system, create a new directory to store your copy of Synful.
 
+```shell
     $ mkdir synful
-    $ cd synful/
+    $ cs synful/
+```
 
 Run the following command to download the Synful framework.
 
+```php
     composer require nafisc/synful
+```
 
 You should now have a working copy of Synful on your system. 
 
