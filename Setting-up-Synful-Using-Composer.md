@@ -7,20 +7,21 @@ To do so, follow the steps laid out at <https://getcomposer.org/download/>.
 ---
 
 #### Downloading Synful
-Once you have Composer set up on your system, create a new directory to store your copy of Synful.
-
-```shell
-    $ mkdir synful
-    $ cs synful/
-```
+Once you have Composer set up on your system, we're going to download and install the 'Synful Manager' package. This will be used to create new instances of Synful, and manage them.
 
 Run the following command to download the Synful framework.
 
 ```php
-    composer require nafisc/synful
+    composer require global nafisc/synful-manager
 ```
 
-You should now have a working copy of Synful on your system. 
+Make sure to place the `~/.composer/vendor/bin` directory (or the equivalent directory for your OS) in your `$PATH` so the `synful` executable can be located by your system.
+
+To create a new instance of a Synful API Framework, simply run:
+
+```php
+    synful new MyFrameWorkName
+```
 
 ---
 
