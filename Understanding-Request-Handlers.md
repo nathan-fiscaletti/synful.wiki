@@ -36,7 +36,7 @@ The constructor is used to set the `$is_public` property of the Request Handler.
 
 _Note: Public request handlers can be disabled by changing the `allow_public_requests` setting in `config.ini`. This will still allow them to be used, but they will require an API key to be accessed._
 
-The `handleRequest` function is used to handle requests sent to the Request Handler. It has to parameters, `$data` and `$is_master_request`. There is also a reference variable already defined for you called `$request_data`.
+The `handleRequest` function is used to handle requests sent to the Request Handler. It has two parameters, `$data` and `$is_master_request`. There is also a reference variable already defined for you called `$request_data`.
 
 * `$data` - This is a reference to the Response object that will be sent back to the client. Since it is a reference, you can modify it without returning it's modified form and the system will still send the proper Response to the client.
 * `$is_master_request` - If this variable is set to true, it means that it is a master key that is being used with the request.
