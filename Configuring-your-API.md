@@ -9,5 +9,6 @@ To start, let's open up the file labeled `config.ini`. For now we are just going
 
 #### Configure the `[sql_databases]` section with your MySQL information. 
 Each database is defined in the following format.
+
     Database-Name=['Database-Host-Name-Or-IP', 'Database-Username', 'Database-Password', 'Database-Name', Database-Port]
 
