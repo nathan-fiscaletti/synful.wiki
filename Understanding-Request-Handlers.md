@@ -14,7 +14,7 @@ You will immediately notice two things
 *The Constructor* 
 
     public function __construct(){
-        $this->is_public = true;
+        $this->is_public = false;
     }
 
 ... and ...
