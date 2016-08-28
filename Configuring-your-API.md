@@ -3,7 +3,7 @@ Configuring your Synful API consists of two basic steps.
 * Creating your `Request Handlers`
 
 #### Setting up `config.ini`
-To start, let's open up the file labeled `config.ini`. For now we are just going to focus one section `[sql_databases]`. If you want a more in depth explanation of everything in `config.ini` please see [Config Run-through ](http://github.com/nathan-fiscaletti/synful).
+To start, let's open up the file labeled `config.ini`. For now we are just going to focus one section `[sql_databases]`. If you want a more in depth explanation of everything in `config.ini` please see [Config Run-through ](https://github.com/nathan-fiscaletti/synful/wiki/Config-Run-Through).
 
 #### Configure the `[sql_databases]` section with your MySQL information. 
 Each database is defined in the following format.
