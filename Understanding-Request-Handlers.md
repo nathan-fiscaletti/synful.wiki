@@ -3,8 +3,10 @@ Request handlers are a tool that Synful uses to parse data received from the use
 #### RequestHandler Interface
 Each request handler implements the `RequestHandler` interface. This interface has only one function, and that is `handleRequest`. This function will be automatically called by Synful when the API Request has this Request Handler assigned to it. (See [Sending Requests](http://github.com/nathan-fiscaletti/synful)).
 
+
 #### Example Request Handlers
 Synful comes packaged with two example Request Handlers. `GetIPExample` and `SqlExample`. It's recommended that you go over these to better learn how Request Handlers operate. 
+
 
 #### Writing your own Request Handler
 After you've created your own Request Handler as documented on the Wiki at [Configuring Your API](https://github.com/nathan-fiscaletti/synful/wiki/Configuring-your-API) you can open it in editor to begin modifying it's logic. 
@@ -34,10 +36,33 @@ The constructor is used to set the `$is_public` property of the Request Handler.
 
 _Note: Public request handlers can be disabled by changing the `allow_public_requests` setting in `config.ini`. This will still allow them to be used, but they will require an API key to be accessed._
 
-The `handleRequest` function is used to handle requests sent to the Request Handler. It has to parameters, `$data` and `$is_master_request`. 
+The `handleRequest` function is used to handle requests sent to the Request Handler. It has to parameters, `$data` and `$is_master_request`. There is also a reference variable already defined for you called `$request_data`.
 
 * `$data` - This is a reference to the Response object that will be sent back to the client. Since it is a reference, you can modify it without returning it's modified form and the system will still send the proper Response to the client.
 * `$is_master_request` - If this variable is set to true, it means that it is a master key that is being used with the request.
+* `$request_data` - This stores all of the data sent by the user to you.
+
+
+**Request Data**
+
+You can access any data sent from the client via the `$request_data` Request object. 
+To access keys sent by the user, simply treat the object as an array. For example, say this request was sent to the public Request Handler called 'GetUserData': 
+
+    {
+        "handler":"GetUserData",
+        "request":{
+            "id":5
+        }
+    }
+
+We could then access this data with the following line of code
+
+    $requested_id = $request_data['id'];
+
+_Note: (Read more on sending requests here: [Sending Request](http://github.com/nathan-fiscaletti/synful))._
+
+
+**Response Object**
 
 You can modify the `$data` response that will be sent back to the client in a few different ways. 
 
