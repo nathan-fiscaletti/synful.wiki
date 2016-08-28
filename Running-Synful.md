@@ -38,4 +38,4 @@ while true;do
 done;
 ```
 
-Next: [Sending Requests](http://github.com/nathan-fiscaletti/synful)
+Next: [Sending Requests](https://github.com/nathan-fiscaletti/synful/wiki/Sending-Requests)
