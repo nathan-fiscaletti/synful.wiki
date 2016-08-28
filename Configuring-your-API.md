@@ -33,7 +33,7 @@ _Note: All request handler names are case sensitive. It is recommended that you 
 
 Once run, there should be a new file created in `src/Synful/RequestHandlers/`. Open this file to start designing your request handler. 
 
-Next: [Understanding Request Handlers](http://github.com/nathan-fiscaletti/synful)
+Next: [Understanding Request Handlers](https://github.com/nathan-fiscaletti/synful/wiki/Understanding-Request-Handlers)
 
 
 
