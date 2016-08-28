@@ -14,3 +14,7 @@ Once you have Composer set up on your system, create a new directory to store yo
 Run the following command to download the Synful framework.
 
     composer require nafisc/synful
+
+You should now have a working copy of Synful on your system. 
+
+Next: [Configuring your API](http://github.com/nathan-fiscaletti/synful)
