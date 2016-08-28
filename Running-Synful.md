@@ -37,3 +37,5 @@ while true;do
     php synful.php standalone;
 done;
 ```
+
+Next: [Sending Requests](http://github.com/nathan-fiscaletti/synful)
