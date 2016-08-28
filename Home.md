@@ -13,11 +13,13 @@ To do so, follow the steps laid out at <https://getcomposer.org/download/>.
 #### Downloading Synful
 Once you have Composer set up on your system, we're going to download and install the 'Synful Manager' package. This will be used to create new instances of Synful, and manage them.
 
-Run the following command to download the Synful framework.
+Run the following command to download the Synful Manager tool.
 
 ```php
     composer require global nafisc/synful-manager
 ```
+
+_Note: Make sure you keep the Synful Manager Tool up to date by running `composer global update nafisc/synful-manager`_
 
 Make sure to place the `~/.composer/vendor/bin` directory (or the equivalent directory for your OS) in your `$PATH` so the `synful` executable can be located by your system.
 
