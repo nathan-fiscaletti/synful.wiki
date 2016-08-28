@@ -63,7 +63,9 @@ To access keys sent by the user, simply treat the object as an array. For exampl
 
 We could then access this data with the following line of code
 
+```php
     $requested_id = $request_data['id'];
+```
 
 _Note: (Read more on sending requests here: [Sending Requests](http://github.com/nathan-fiscaletti/synful))._
 
