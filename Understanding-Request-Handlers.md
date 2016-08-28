@@ -11,15 +11,15 @@ After you've created your own Request Handler as documented on the Wiki at [Conf
 
 You will immediately notice two things
 
-* The Constructor
+*The Constructor* 
 
     public function __construct(){
-    	$this->is_public = true;
+        $this->is_public = true;
     }
 
-- and -
+... and ...
 
-* The `handleRequest` function
+*The `handleRequest` function*
 
     public function handleRequest(Response &$data, $is_master_request = false){
         $request_data =& $data->request;
@@ -27,4 +27,48 @@ You will immediately notice two things
         // Insert your code here
 
     }
+
+Let's go over these.
+
+The constructor is used to set the `$is_public` property of the Request Handler. Each Request Handler can be set as either a public Request Handler or a private Request Handler. By default they are all set to private. When a Request Handler is set to public, it means that anyone can access that Request Handler without an API Key. This is generally not something you should do, unless you are specifically aiming for a public API. 
+
+_Note: Public request handlers can be disabled by changing the `allow_public_requests` setting in `config.ini`. This will still allow them to be used, but they will require an API key to be accessed._
+
+The `handleRequest` function is used to handle requests sent to the Request Handler. It has to parameters, `$data` and `$is_master_request`. 
+
+* `$data` - This is a reference to the Response object that will be sent back to the client. Since it is a reference, you can modify it without returning it's modified form and the system will still send the proper Response to the client.
+* `$is_master_request` - If this variable is set to true, it means that it is a master key that is being used with the request.
+
+You can modify the `$data` response that will be sent back to the client in a few different ways. 
+
+Firstly, you can set the HTTP Response Code by using `$data->code = CODE;`. (See [HTTP Response Codes](https://en.wikipedia.org/wiki/List_of_HTTP_status_codes) for a list of these codes.)
+
+Secondly, you can add response parameters to this Response object. There are three functions specifically for doing this. `$data->setResponse('key', $value);`, `$data->overloadResponse($key_value_array);` and `$data->setResponses($key_value_array);`. 
+
+Let's go over how these three can be used. 
+
+* `$data->setRespone('key', $value)` - This function will assign a value to a key in the response. You can assign as many key/value pairs as you'd like to the Response object. 
+
+Example:
+
+    $data->setRespone('name', 'nathan');
+
+* `$data->setResponses($key_value_array)` - This function will append an array of key/value pairs to the response object.
+
+Example:
+
+    $data->setResponses(['name' => 'nathan', 'age' => 21]);
+
+* `$data->overloadResponse($key_value_array)` - This function will overwrite all key/value pairs in the response object with the key/values stored in the Response object.
+
+Example:
+
+    $data->setResponse('name', 'nathan');
+    $data->overloadResponse(['age' => 20, 'hair_color' => 'brown']);
+    // The response object no longer has a key/value pair for name
+
+You can familiarize yourself further with the Response object by viewing the `src/Synful/Response.php` class.
+
+
+
 
