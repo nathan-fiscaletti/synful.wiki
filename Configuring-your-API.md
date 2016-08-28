@@ -27,7 +27,7 @@ Once your databases are configured, save the file and close out of it.
 #### Creating your Request Handler
 To create your request handler open a CLI interface and change directory to your Synful directory. 
 
-Synful has a few handy built in command line parameters that you can use. You can read more about those on the [Synful CLI Parameters](http://github.com/nathan-fiscaletti/synful) Wiki page.
+Synful has a few handy built in command line parameters that you can use. You can read more about those on the [CLI Usage Run Through](http://github.com/nathan-fiscaletti/synful) Wiki page.
 
 Once you're in that directory, run the following command.
 
