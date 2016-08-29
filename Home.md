@@ -11,7 +11,7 @@ To do so, follow the steps laid out at <https://getcomposer.org/download/>.
 ---
 
 #### Downloading Synful
-Once you have Composer set up on your system, we're going to download and install the 'Synful Manager' package. This will be used to create new instances of Synful, and manage them.
+Once you have Composer set up on your system, we're going to download and install the '[Synful Manager](http://github.com/nathan-fiscaletti/synful-manager)' package. This will be used to create new instances of Synful, and manage them.
 
 Run the following command to download the Synful Manager tool.
 
