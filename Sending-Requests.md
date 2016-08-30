@@ -7,9 +7,10 @@
 
 #### Formatting Requests
 
-Requests should all be formatted in JSON. There are three major parts to each request. 
+Requests should all be formatted in JSON. There are four major parts to each request. 
 
-* `key` - The API Key for accessing the Request Handler
+* `user` - The email associated with your API Key
+* `key` - The Private API Key for accessing the Request Handler
 * `handler` - The Request Handler to use for handling the Request
 * `request` - The Request Data
 
@@ -17,6 +18,7 @@ Requests should all be formatted in JSON. There are three major parts to each re
 
 ```json
 {
+    "user":"user@domain.com",
     "key":"aec433ae...df312",
     "handler":"MyHandlerName",
     "request":{
@@ -27,4 +29,4 @@ Requests should all be formatted in JSON. There are three major parts to each re
 
 Inside of the `request` field of the JSON Request Data,  you can put any information you want. This is the object that get's deserialized and sent to the Request Handler defined to be processed. 
 
-_Note: When using a public request handler, the `key` field is not required._
+_Note: When using a public request handler, the `key` and `user` fields are not required._
