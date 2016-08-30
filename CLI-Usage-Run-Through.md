@@ -33,7 +33,7 @@ php synful.php [arg1, arg2, ...]
 |enablekey|`enablekey=<email/id>`|Enables a key that has been disabled based on email or ID.|
 |listkeys|`listkeys`|Outputs a list of all API Keys.|
 
-Firewall Management Parameters
+### Firewall Management Parameters
 |Parameter|Usage|Description|
 |---|---|---|
 |firewallip|`firewallip=<email/id>,<ip>,<block>`|Firewalls an IP Address on the specified key with the specified block value|
