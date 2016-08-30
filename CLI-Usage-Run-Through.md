@@ -18,4 +18,4 @@ php synful.php [arg1, arg2, ...]
 |port|`port=<0 - 65535>`|Defines a different port to run the standalone server on.|
 |multithread|`multithread[=true/false]`|Tells the system to use a multithread server. (Requires multithread support in PHP).|
 |createhandler|`createhandler=<name>`|Creates a new Request Handler with the specified name in `src/Synful/RequestHandlers`.|
-|createkey|createkey=\<email\>,\<First_Last\>,\<is_whitelist_only_as_int\>|Creates a new API key with the specified information.|
+|createkey|`createkey=<email>,<First_Last>,<is_whitelist_only_as_int>`|Creates a new API key with the specified information.|
