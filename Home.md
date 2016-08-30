@@ -29,6 +29,12 @@ To create a new instance of a Synful API Framework, simply run:
     synful new MyFrameWorkName
 ```
 
+After running that command, `cd` into the new directory containing `composer.json`. Run the following command to complete the set up of your new API.
+
+```php
+    composer install --no-scripts
+```
+
 ---
 
 Next: [Configuring your API](https://github.com/nathan-fiscaletti/synful/wiki/Configuring-your-API)
