@@ -35,6 +35,14 @@ After running that command, `cd` into the new directory containing `composer.jso
     composer install --no-scripts
 ```
 
+_Note: If you're running on ubuntu with apache, you will need to run the following commands from the root of the Synful directory_
+
+```php
+    chmod -R +x .
+    chmod -R 700 .
+    chown -R www-data .
+```
+
 ---
 
 Next: [Configuring your API](https://github.com/nathan-fiscaletti/synful/wiki/Configuring-your-API)
