@@ -31,7 +31,7 @@ php synful.php [arg1, arg2, ...]
 |removekey|`removekey=<email/id>`|Removes a key from the System based on email or ID.|
 |disablekey|`disablekey=<email/id>`|Disables a key (making it unable to be used) based on email or ID.|
 |enablekey|`enablekey=<email/id>`|Enables a key that has been disabled based on email or ID.|
-|listkeys|`listkeys[=true/false]`|Outputs a list of all API Keys.|
+|listkeys|`listkeys`|Outputs a list of all API Keys.|
 
 ### Firewall Management Parameters
 |Parameter|Usage|Description|
