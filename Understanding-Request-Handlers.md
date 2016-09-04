@@ -107,7 +107,7 @@ Example:
     // The response object no longer has a key/value pair for name
 ```
 
-You can familiarize yourself further with the Response object by viewing the `src/Synful/Response.php` class.
+You can familiarize yourself further with the Response object by viewing the [`src/Synful/Response.php`](https://github.com/nathan-fiscaletti/synful/blob/master/src/Synful/Response.php) class.
 
 ---
 
