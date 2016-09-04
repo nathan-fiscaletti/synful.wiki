@@ -47,7 +47,7 @@ The constructor is used to set the `$is_public` property of the Request Handler 
 
 * `private` - When a Request Handler is set to private, it means that only keys defined in the `white_list_keys` property of the request handler are granted access to it. These are defined based on email addresses associated with the API Key, or you can use Database ID's. To set a Request Handler to private, simply add emails to the `white_list_keys` property of the class in the class constructor.
 
-* `standard` - When a Request Handler is set to standard, it means that it can only be accessed with an API Key, but that ANY API Key can access it. 
+* `standard` - When a Request Handler is set to standard, it means that it can only be accessed with an API Key, but that ANY API Key can access it. You do not need to do anything special to make a Standard Request handler. Just make sure that neither `is_public` or `white_list_keys` are defined. 
 
  
 _Note: Public request handlers can be disabled by changing the `allow_public_requests` setting in `config.ini`. This will still allow them to be used, but they will be changed to Standard Request Handlers and require an API key to be accessed._
