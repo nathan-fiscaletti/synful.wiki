@@ -39,3 +39,4 @@ php synful.php [arg1, arg2, ...]
 |firewallip|`firewallip=<email/id>,<ip>,<block>`|Firewalls an IP Address on the specified key with the specified block value|
 |unfirewallip|`unfirewallip=<email/id>,<ip>`|Removes the firewall entry for the specified ip on the specified key|
 |showfirewall|`showfirewall=<email/id>`|Lists firewall entries for a specific key.|
+|whitelistonly|`whitelistonly=<email/id>,<true/false>`|Enables or disables the 'White-List Only' Option for the specified key.|
