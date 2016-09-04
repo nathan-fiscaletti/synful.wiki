@@ -19,6 +19,10 @@ You will immediately notice two things
 ```php
 public function __construct(){
     $this->is_public = false;
+    $this->white_list_keys = [
+        'john@acme.com',
+        'person@place.com',
+    ];
 }
 ```
 
@@ -37,9 +41,16 @@ public function handleRequest(Response &$data, $is_master_request = false){
 
 Let's go over these.
 
-The constructor is used to set the `$is_public` property of the Request Handler. Each Request Handler can be set as either a public Request Handler or a private Request Handler. By default they are all set to private. When a Request Handler is set to public, it means that anyone can access that Request Handler without an API Key. This is generally not something you should do, unless you are specifically aiming for a public API. 
+The constructor is used to set the `$is_public` property of the Request Handler and to managed whitelisted keys. Each Request Handler can be set as one of three types. A Public Request Handler, a Private Request Handler, or a Standard Request Handler. By default they are all set to Standard. 
 
-_Note: Public request handlers can be disabled by changing the `allow_public_requests` setting in `config.ini`. This will still allow them to be used, but they will require an API key to be accessed._
+* `public` - When a Request Handler is set to public, it means that anyone can access that Request Handler without an API Key. This is generally not something you should do, unless you are specifically aiming for a public API.
+
+* `private` - When a Request Handler is set to private, it means that only keys defined in the `white_list_keys` property of the request handler are granted access to it. These are defined based on email addresses associated with the API Key, or you can use Database ID's.
+
+* `standard` - When a Request Handler is set to standard, it means that it can only be accessed with an API Key, but that ANY API Key can access it. 
+
+ 
+_Note: Public request handlers can be disabled by changing the `allow_public_requests` setting in `config.ini`. This will still allow them to be used, but they will be changed to Standard Request Handlers and require an API key to be accessed._
 
 The `handleRequest` function is used to handle requests sent to the Request Handler. It has two parameters, `$data` and `$is_master_request`. There is also a reference variable already defined for you called `$request_data`.
 
