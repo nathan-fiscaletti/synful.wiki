@@ -16,7 +16,7 @@ Once you have Composer set up on your system, we're going to download and instal
 Run the following command to download the Synful Manager tool.
 
 ```php
-    composer require global nafisc/synful-manager
+    composer global require nafisc/synful-manager
 ```
 
 _Note: Make sure you keep the Synful Manager Tool up to date by running `composer global update nafisc/synful-manager`_
