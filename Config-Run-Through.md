@@ -8,6 +8,7 @@
 |multithread|If set to `true`, when running in `Standalone` mode, the system will run with multithread support.|
 |color|If set to `true`, the system will enable console color codes when runnin in `Standalone` mode.|
 |main_database|The main database to use from the `[sql_databases]` section for storing API Keys and other framework related data.|
+|production|If set to false, line numbers and file names will be displayed with errors.|
 
 ## `[sql_databases]`
 
