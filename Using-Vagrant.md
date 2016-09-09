@@ -13,7 +13,7 @@ vagrant init bento/ubuntu-16.04
 ```
 
 #### Creating the Synful Vagrant Box
-Now that we have the base box imported, change directory into your Synful root directory. (This directory should contain the `synful.php` file and the `config.ini` file). 
+Now that we have the base box imported, change directory into your Synful root directory. (This directory should contain the `synful.php` file and the `Vagrantfile` file). 
 
 Run the following command to set up the Synful Vagrant Box
 
