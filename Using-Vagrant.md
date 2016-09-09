@@ -1,16 +1,19 @@
 Synful API comes packaged with a [Vagrantfile](https://github.com/nathan-fiscaletti/synful/blob/master/Vagrantfile) for setting up a test environment. Using this Vagrantfile is very simple. 
 
-First, make sure you have both Vagrant and Virtual Box installed on the system.
+#### Installing Vagrant
+First, you need to make sure you have both Vagrant and Virtual Box installed on the system. The following two links will detail how to install these.
 
 [Vagrant Downloads](https://www.vagrantup.com/downloads.html) | [Virtual Box Downloads](https://www.virtualbox.org/wiki/Downloads)
 
-After both of these are installed, you will need to import the `bento/ubuntu-16.04` vagrant box. To do this, simply run
+#### Importing Vagrant Box
+After you've verified that Vagrant and VirtualBox are installed, you will need to import the `bento/ubuntu-16.04` vagrant box. To do this, simply run
 
 ```
 vagrant init bento/ubuntu-16.04
 ```
 
-Now, change directory into your Synful root directory. (This directory should contain the `synful.php` file and the `config.ini` file). 
+#### Creating the Synful Vagrant Box
+Now that we have the base box imported, change directory into your Synful root directory. (This directory should contain the `synful.php` file and the `config.ini` file). 
 
 Run the following command to set up the Synful Vagrant Box
 
@@ -26,10 +29,9 @@ SQL will also have been set up on the vagrant box, and any time you access Synfu
 
 _Note: If you want Synful to utilize this database for CLI usage (Creating new API Keys, etc) from your host machine, simply change the host setting for the Synful database definition in `config.ini` to match the IP of the vagrant box._
 
-You can also access MySql without SSHing into this Vagrant Box. The credentials by default are
+#### Accessing MySql
+With this Vagrant box, you can access MySql without using SSH. The credentials by default are
 
-Username: `root` and Password: `password`
-
-The host should be the same IP as your vagrant box.
+Username: `root` and Password: `password`. The host should be the same IP as your vagrant box.
 
 Next: [Sending Requests](https://github.com/nathan-fiscaletti/synful/wiki/Sending-Requests)
