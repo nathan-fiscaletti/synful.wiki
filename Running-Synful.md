@@ -40,4 +40,4 @@ done;
 
 ---
 
-Next: [Using Vagrant](https://github.com/nathan-fiscaletti/synful/wiki/Using-the-Synful-API-Vagrant-Development-Environment)
+Next: [Using Vagrant](https://github.com/nathan-fiscaletti/synful/wiki/Using-Vagrant)
