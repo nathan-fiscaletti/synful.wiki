@@ -1,4 +1,4 @@
-Synful API comes packaged with a Vagrantfile for setting up a test environment. Using this Vagrantfile is very simple. 
+Synful API comes packaged with a [Vagrantfile](https://github.com/nathan-fiscaletti/synful/blob/master/Vagrantfile) for setting up a test environment. Using this Vagrantfile is very simple. 
 
 First, make sure you have both Vagrant and Virtual Box installed on the system.
 
