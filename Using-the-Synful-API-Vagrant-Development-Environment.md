@@ -31,3 +31,5 @@ You can also access MySql without SSHing into this Vagrant Box. The credentials 
 Username: `root` and Password: `password`
 
 The host should be the same IP as your vagrant box.
+
+Next: [Sending Requests](https://github.com/nathan-fiscaletti/synful/wiki/Sending-Requests)
