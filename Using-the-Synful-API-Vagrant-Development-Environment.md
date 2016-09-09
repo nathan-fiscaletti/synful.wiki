@@ -22,7 +22,7 @@ This will create a `.vagrant` folder storing the actual virtual machines data.
 
 After the script runs, it should give you two URL's to access the website in browser. Generally, the second URL is the one you will want to use. 
 
-SQL will also have been set up on the vagrant box, and any time you access Synful through browser it will use the SQL database on the vagrant box. 
+SQL will also have been set up on the vagrant box, and any time you access Synful through browser it will use the SQL database on the vagrant box. When you run the API on the new database for the first time, you should see a private master key generated for the new database.
 
 _Note: If you want Synful to utilize this database for CLI usage (Creating new API Keys, etc) from your host machine, simply change the host setting for the Synful database definition in `config.ini` to match the IP of the vagrant box._
 
