@@ -4,12 +4,17 @@ Synful is a simple PHP framework that will allow you to create a customized API 
 ### How can I get Synful?
 * Install via Git
 
-#### Installing Git
-First, make sure you have git installed on your system.
+First, make sure you have both git and composer installed on your system. (Composer will be needed for downloading dependencies) 
 
+#### Installing Composer
+To install composer, follow the steps laid out at <https://getcomposer.org/download/>.
+
+#### Installing Git
 ```php
 sudo apt-get install git
 ```
+
+
 
 ---
 
