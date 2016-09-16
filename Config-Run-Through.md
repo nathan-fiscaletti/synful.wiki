@@ -1,4 +1,4 @@
-`(deprecated - update coming soon)`
+`(This section is currently deprecated. While most of these setting still exist and have the same effect, the file structure has been drastically changed. An update to this documentation will be coming soon)`
 ## `[system]`
 
 |Setting|Effect|
