@@ -1,4 +1,5 @@
 `(This section is currently deprecated. While most of these setting still exist and have the same effect, the file structure has been drastically changed. An update to this documentation will be coming soon)`
+
 Configuring your Synful API consists of two basic steps. 
 * Setting up `config.ini`
 * Creating your `Request Handlers`
