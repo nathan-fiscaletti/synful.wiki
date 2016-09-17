@@ -39,7 +39,8 @@ After cloning the repository, `cd` into the new directory containing `composer.j
 or 
 
 ```php
-    ./synful install
+    Linux/Mac: ./synful install
+    Windows:   synful install
 ```
 
 _Note: If you're running on ubuntu with apache, you will need to run the following commands from the root of the Synful directory_
