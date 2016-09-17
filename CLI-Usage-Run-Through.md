@@ -10,15 +10,6 @@
 
 ---
 
-### Server Parameters
-|Parameter|Usage|Description|
-|---------|-----|-----------|
-|standalone|`standalone[=true/false]`|Tells the system to open a local socket instead of relying on a web server.|
-|logfile|`logfile=<filename>`|Defines a different log file to store system logs in.|
-|ip|`ip=<x.x.x.x>`|Defines a different IP to run the standalone server on.|
-|port|`port=<0 - 65535>`|Defines a different port to run the standalone server on.|
-|multithread|`multithread[=true/false]`|Tells the system to use a multithread server. (Requires multithread support in PHP).|
-
 ### Handler Parameters
 |Parameter|Usage|Description|
 |---|---|---|
@@ -40,3 +31,8 @@
 |unfirewallip|`unfirewallip=<email/id>,<ip>`|Removes the firewall entry for the specified ip on the specified key|
 |showfirewall|`showfirewall=<email/id>`|Lists firewall entries for a specific key.|
 |whitelistonly|`whitelistonly=<email/id>,<true/false>`|Enables or disables the 'White-List Only' Option for the specified key.|
+
+### Sql Management
+|Parameter|Usage|Description|
+|---|---|---|
+|listsql|`listsql`|Displays a list of all MySql Servers and associated databases configured in synful
