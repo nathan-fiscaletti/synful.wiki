@@ -38,7 +38,7 @@ After cloning the repository, `cd` into the new directory containing `composer.j
 
 or 
 
-```
+```php
     ./synful install
 ```
 
