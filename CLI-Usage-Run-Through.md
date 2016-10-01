@@ -1,7 +1,7 @@
 **Main CLI Usage**
 
 ```bash
-./synful [arg1, arg2, ...]
+synful [arg1, arg2, ...]
 ```
 
 `[]` denotes an optional part of usage
