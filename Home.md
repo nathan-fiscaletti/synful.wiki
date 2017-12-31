@@ -36,7 +36,7 @@ You should now have a working copy of Synful.
 
 After cloning the repository, `cd` into the new directory containing `composer.json`.
 
-Next you will need to configure your primary Synful database. Look at [Configuring Your API](https://github.com/nathan-fiscaletti/synful/wiki/Configuring-your-API) for information on how to do this.
+Next you will need to configure your primary Synful database. Look at [Setting up Synful Databases](https://github.com/nathan-fiscaletti/synful/wiki/Setting-up-Synful-Databases) for information on how to do this.
 
 Once you have configured your default Synful database, run the following command to complete the set up of your new API.
 
@@ -56,4 +56,4 @@ This will install all required dependencies and create the default tables in the
 
 ---
 
-Next: [Configuring your API](https://github.com/nathan-fiscaletti/synful/wiki/Configuring-your-API)
+Next: [Setting Up Synful Databases](https://github.com/nathan-fiscaletti/synful/wiki/Setting-up-Synful-Databases)
