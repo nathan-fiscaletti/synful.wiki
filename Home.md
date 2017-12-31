@@ -34,24 +34,24 @@ Run the following command to clone the Synful repository
 You should now have a working copy of Synful.
 
 
-After cloning the repository, `cd` into the new directory containing `composer.json`. Run one of the the following commands to complete the set up of your new API.
+After cloning the repository, `cd` into the new directory containing `composer.json`.
 
-```php
-    composer install --no-scripts
-```
+Next you will need to configure your primary Synful database. Look at [Configuring Your API](https://github.com/nathan-fiscaletti/synful/wiki/Configuring-your-API) for information on how to do this.
 
-or 
+Once you have configured your default Synful database, run the following command to complete the set up of your new API.
 
 ```php
     ./synful install
 ```
 
-_Note: If you're running on ubuntu with apache, you will need to run the following commands from the root of the Synful directory_
+This will install all required dependencies and create the default tables in the primary Synful database.
 
-```php
+> _Note: If you're running on ubuntu with apache, you will need to run the following commands from the root of the Synful directory_
+
+```bash
     chmod -R +x .
     chmod -R 700 .
-    chown -R www-data .
+    chown -R www-data: .
 ```
 
 ---
