@@ -5,6 +5,8 @@
 To start, let's open up the database configuration file located in `config/SqlServers.php`.
 
 > Synful has the ability to connect to as many SQL Servers and associated databases as you want. Each database will remain dormant until a request is made to it, at which time a connection will be established with the database. 
+>
+> This means that if you have a RequestHandler that does not require any Database connection and is marked as `public` (does not require an API key), no database connections will be made at all during the request.
 
 ---
 
