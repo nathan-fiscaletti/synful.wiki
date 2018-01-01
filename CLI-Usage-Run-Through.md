@@ -1,38 +1,41 @@
-**Main CLI Usage**
+### Command Line Run Through
 
-```bash
-synful [arg1, arg2, ...]
-```
+**Usage: ./synful [options]**
 
-`[]` denotes an optional part of usage
+Options:
 
-`<>` denotes a required part of usage
+#### API Key Management
 
----
+|Command|Alias|Parameters|Description|
+|---|---|---|---|
+|-ck|-create-key|[email] [name] [security_level] [whitelist_only]|Creates a new API key with the specified information.|
+|-dk|-disable-key|[email_or_id]|Disables a key (making it unable to be used) based on email or ID.|
+|-ek|-enable-key|[email_or_id]|Enables a key that has been disabled based on email or ID.|
+|-lk|-list-keys||Outputs a list of all API Keys.|
+|-rk|-remove-key|[email_or_id]|Removes a key from the System based on email or ID.|
+|-ta|-test-auth|[auth] [key]|Test authentication for an API key.|
+|-uk|-update-key|[email_or_id]|Generates a new key for an API Key.|
+|-w|-white-list-only|[email_or_id] [value]|Enables or disables the 'White-List Only' Option for the specified key.|
 
-### Handler Parameters
-|Parameter|Usage|Description|
-|---|---|---|
-|createhandler|`createhandler=<name>`|Creates a new Request Handler with the specified name in `src/Synful/RequestHandlers`.|
 
-### Key Management Parameters
-|Parameter|Usage|Description|
-|---|---|---|
-|createkey|`createkey=<email>,<First_Last>,<is_whitelist_only_as_int>`|Creates a new API key with the specified information.|
-|removekey|`removekey=<email/id>`|Removes a key from the System based on email or ID.|
-|disablekey|`disablekey=<email/id>`|Disables a key (making it unable to be used) based on email or ID.|
-|enablekey|`enablekey=<email/id>`|Enables a key that has been disabled based on email or ID.|
-|listkeys|`listkeys`|Outputs a list of all API Keys.|
+#### Firewall Management
 
-### Firewall Management Parameters
-|Parameter|Usage|Description|
-|---|---|---|
-|firewallip|`firewallip=<email/id>,<ip>,<block>`|Firewalls an IP Address on the specified key with the specified block value|
-|unfirewallip|`unfirewallip=<email/id>,<ip>`|Removes the firewall entry for the specified ip on the specified key|
-|showfirewall|`showfirewall=<email/id>`|Lists firewall entries for a specific key.|
-|whitelistonly|`whitelistonly=<email/id>,<true/false>`|Enables or disables the 'White-List Only' Option for the specified key.|
+|Command|Alias|Parameters|Description|
+|---|---|---|---|
+|-f|-firewall-ip|[email_or_id] [ip] [block_value]|Firewalls an IP Address on the specified key with the specified block value.|
+|-sf|-show-firewall|[email_or_id]|Lists firewall entries for a specific key.|
+|-uf|-unfirewall-ip|[email_or_id] [ip]|Removes the firewall entry for the specified ip on the specified key.|
 
-### Sql Management
-|Parameter|Usage|Description|
-|---|---|---|
-|listsql|`listsql`|Displays a list of all MySql Servers and associated databases configured in synful
+
+#### Other Commands
+|Command|Alias|Parameters|Description|
+|---|---|---|---|
+|-cl|-color|[bool]|Use to enable/disable console color at run time.|
+|-ch|-create-handler|[name]|Creates a request handler with the specified name in src/Synful/RequestHandlers.|
+|-ct|-create-tables||Create the default MySql tables for Synful.|
+|-h|-help||Displays usage and descriptions for all comamnd line parameters.|
+|-hc|-hide-config|[bool]|Used to hide config change messages on initialization.|
+|-lsql|-list-sql||Lists the Sql Servers and child databases stored in SqlServers.php|
+|-o|-output|[level]|Minimizes output when creating or updating api keys. Must be set first.|
+
+
