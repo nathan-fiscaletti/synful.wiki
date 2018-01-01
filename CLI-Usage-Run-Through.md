@@ -1,5 +1,3 @@
-### Command Line Run Through
-
 **Usage: ./synful [options]**
 
 Options:
