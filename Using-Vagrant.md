@@ -38,5 +38,3 @@ Username: `root` and Password: `password`. The host should be the same IP as you
 mysql -h x.x.x.x -u root -p
 Password: password
 ```
-
-Next: [Sending Requests](https://github.com/nathan-fiscaletti/synful/wiki/Sending-Requests)
