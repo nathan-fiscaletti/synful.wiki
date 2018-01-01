@@ -9,7 +9,7 @@ First, you need to make sure you have both Vagrant and Virtual Box installed on 
 After you've verified that Vagrant and VirtualBox are installed, you will need to import the `bento/ubuntu-16.04` vagrant box. To do this, simply run
 
 ```php
-vagrant init bento/ubuntu-16.04
+    vagrant init bento/ubuntu-16.04
 ```
 
 #### Creating the Synful Vagrant Box
@@ -18,7 +18,7 @@ Now that we have the base box imported, change directory into your Synful root d
 Run the following command to set up the Synful Vagrant Box
 
 ```php
-vagrant up
+    ./synful vagrant
 ```
 
 This will create a `.vagrant` folder storing the actual virtual machines data. 
@@ -35,6 +35,6 @@ With this Vagrant box, you can access MySql without using SSH. The credentials b
 Username: `root` and Password: `password`. The host should be the same IP as your vagrant box.
 
 ```php
-mysql -h x.x.x.x -u root -p
-Password: password
+    mysql -h x.x.x.x -u root -p
+    Password: password
 ```
