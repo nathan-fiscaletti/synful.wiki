@@ -35,6 +35,6 @@ With this Vagrant box, you can access MySql without using SSH. The credentials b
 Username: `root` and Password: `password`. The host should be the same IP as your vagrant box.
 
 ```php
-    mysql -h x.x.x.x -u root -p
+    $ mysql -h x.x.x.x -u root -p
     Password: password
 ```
