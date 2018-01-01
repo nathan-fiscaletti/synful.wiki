@@ -2,6 +2,16 @@
 
 Options:
 
+#### External 
+
+> _Note: These commands are run outside of the primary Synful process._
+
+|Command|Alias|Parameters|Description|
+|---|---|---|---|
+|install|||Installs all dependencies for Synful and executes `./synful -ct` to create the default tables.|
+|update|||Updates the dependencies for Synful|
+|vagrant|||If a vagrant environment is already up, this will destroy it. If one is not up, this will bring up a new Vagrant environment|
+
 #### API Key Management
 
 |Command|Alias|Parameters|Description|
@@ -35,5 +45,4 @@ Options:
 |-hc|-hide-config|[bool]|Used to hide config change messages on initialization.|
 |-lsql|-list-sql||Lists the Sql Servers and child databases stored in SqlServers.php|
 |-o|-output|[level]|Minimizes output when creating or updating api keys. Must be set first.|
-
 
