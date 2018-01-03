@@ -14,10 +14,6 @@
 |---|---|
 |allow_public_requests|If set to `true`, public requests will be allowed on the server. If not, both public and private requests will require API Keys to be accessed.|
 
-### SqlServers.php
-
-See [Setting up Synful Databases](https://github.com/nathan-fiscaletti/synful/wiki/2.-Setting-up-Synful-Databases)
-
 ### System.php
 
 |Setting|Effect|
@@ -27,3 +23,7 @@ See [Setting up Synful Databases](https://github.com/nathan-fiscaletti/synful/wi
 |display_errors|If set to true, fatal errors will be displayed.|
 |pretty_responses|If set to true, JSON responses will be formatted using JSON_PRETTY_PRINT.|
 |allow_pretty_responses_on_get|If set to true, JSON responses will be formatted using JSON_PRETTY_PRINT when the `pretty` $_GET parameter is passed.|
+
+### SqlServers.php
+
+See [Setting up Synful Databases](https://github.com/nathan-fiscaletti/synful/wiki/2.-Setting-up-Synful-Databases)
