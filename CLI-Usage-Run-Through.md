@@ -40,6 +40,7 @@ Options:
 |---|---|---|---|
 |-cl|-color|[bool]|Use to enable/disable console color at run time.|
 |-ch|-create-handler|[name]|Creates a request handler with the specified name in src/Synful/RequestHandlers.|
+|-cmw|-create-middleware|[name]|Creates a new Middleware implementation with the specified name in src/Synful/Util/MiddleWare.|
 |-ct|-create-tables||Create the default MySql tables for Synful.|
 |-h|-help||Displays usage and descriptions for all comamnd line parameters.|
 |-hc|-hide-config|[bool]|Used to hide config change messages on initialization.|
