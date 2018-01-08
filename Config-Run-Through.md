@@ -23,6 +23,8 @@
 |display_errors|If set to true, fatal errors will be displayed.|
 |pretty_responses|If set to true, JSON responses will be formatted using JSON_PRETTY_PRINT.|
 |allow_pretty_responses_on_get|If set to true, JSON responses will be formatted using JSON_PRETTY_PRINT when the `pretty` $_GET parameter is passed.|
+|global_middleware|An array of the global middleware to apply to all requests.|
+|serializer|The default serializer to apply to all requests|
 
 ### SqlServers.php
 
