@@ -16,23 +16,23 @@ Options:
 
 |Command|Alias|Parameters|Description|
 |---|---|---|---|
-|-ck|-create-key|[email] [name] [security_level] [whitelist_only]|Creates a new API key with the specified information.|
-|-dk|-disable-key|[email_or_id]|Disables a key (making it unable to be used) based on email or ID.|
-|-ek|-enable-key|[email_or_id]|Enables a key that has been disabled based on email or ID.|
+|-ck|-create-key|[auth] [name] [security_level] [whitelist_only]|Creates a new API key with the specified information.|
+|-dk|-disable-key|[auth_or_id]|Disables a key (making it unable to be used) based on authentication handle or ID.|
+|-ek|-enable-key|[auth_or_id]|Enables a key that has been disabled based on authentication handle or ID.|
 |-lk|-list-keys||Outputs a list of all API Keys.|
-|-rk|-remove-key|[email_or_id]|Removes a key from the System based on email or ID.|
+|-rk|-remove-key|[auth_or_id]|Removes a key from the System based on authentication handle or ID.|
 |-ta|-test-auth|[auth] [key]|Test authentication for an API key.|
-|-uk|-update-key|[email_or_id]|Generates a new key for an API Key.|
-|-w|-white-list-only|[email_or_id] [value]|Enables or disables the 'White-List Only' Option for the specified key.|
+|-uk|-update-key|[auth_or_id]|Generates a new private key for an API Key.|
+|-w|-white-list-only|[auth_or_id] [value]|Enables or disables the 'White-List Only' Option for the specified key.|
 
 
 #### Firewall Management
 
 |Command|Alias|Parameters|Description|
 |---|---|---|---|
-|-f|-firewall-ip|[email_or_id] [ip] [block_value]|Firewalls an IP Address on the specified key with the specified block value.|
-|-sf|-show-firewall|[email_or_id]|Lists firewall entries for a specific key.|
-|-uf|-unfirewall-ip|[email_or_id] [ip]|Removes the firewall entry for the specified ip on the specified key.|
+|-f|-firewall-ip|[auth_or_id] [ip] [block_value]|Firewalls an IP Address on the specified key with the specified block value.|
+|-sf|-show-firewall|[auth_or_id]|Lists firewall entries for a specific key.|
+|-uf|-unfirewall-ip|[auth_or_id] [ip]|Removes the firewall entry for the specified ip on the specified key.|
 
 
 #### Other Commands
