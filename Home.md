@@ -6,7 +6,7 @@ Synful is a simple PHP framework that will allow you to create a customized API 
 
 This wiki represents the latest "Release" of Synful and does not reflect changes currently active in the `master` branch version of the code. It is updated one to two days prior to the release of a new version of the Synful Framework.
 
-Current Documented Version: [v1.1.5](https://github.com/nathan-fiscaletti/synful/releases/tag/v1.1.5)
+Current Documented Version: [v1.1.6](https://github.com/nathan-fiscaletti/synful/releases/tag/v1.1.6)
 
 ---
 
