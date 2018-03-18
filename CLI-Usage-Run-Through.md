@@ -46,4 +46,5 @@ Options:
 |-h|-help||Displays usage and descriptions for all comamnd line parameters.|
 |-hc|-hide-config|[bool]|Used to hide config change messages on initialization.|
 |-lsql|-list-sql||Lists the Sql Servers and child databases stored in SqlServers.php|
+|-lrh|-list-request-handlers||List all RequestHandlers currently registered in the System.|
 |-o|-output|[level]|Minimizes output when creating or updating api keys. Must be set first.|
