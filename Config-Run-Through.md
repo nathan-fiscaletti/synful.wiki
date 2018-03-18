@@ -1,5 +1,10 @@
 > _Note: All configurations are stored in the `config/` folder._
 
+### CommandLine.php
+|Setting|Effect|
+|---|---|
+|commands|A list of classes that should be registered in the System as commands.|
+
 ### Files.php
 |Setting|Effect|
 |---|---|
@@ -7,6 +12,11 @@
 |logfile|The log file to use for storing logs.|
 |split_logfiles|If set to `true`, log files will be split to keep file sizes small. Each new log will be appended with a `.x` where `x` is the number of the log file.|
 |max_logfile_lines|The maximum number of lines to allow a log file to have before creating a new one|
+
+### RequestHandlers.php
+|Setting|Effect|
+|---|---|
+|registered|A list of classes that should be registered in the System as RequestHandlers.|
 
 ### Security.php
 
