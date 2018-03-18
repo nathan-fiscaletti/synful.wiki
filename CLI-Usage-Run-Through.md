@@ -1,3 +1,16 @@
+> Note: You can add more commands in `\Synful\Util\CLIParser\Commands`.
+      Once you add a new command, you need to register it in 
+      `./config/CommandLine.php`.
+> ```php
+> return [
+>     'commands' => [
+>         . . .
+>         \Synful\Util\CLIParser\Commands\MyCommand::class,
+>     ];
+> ];
+> ```
+
+
 **Usage: ./synful [options]**
 
 Options:
