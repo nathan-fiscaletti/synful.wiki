@@ -10,6 +10,42 @@
 > ];
 > ```
 
+### Creating a custom command
+
+You can create your own CLI command by using the following command:
+
+```php
+$ ./synful -create-command MyCommand
+```
+
+This will create the custom command in `./src/Synful/App/Commands`. 
+
+> Note: You will need to register the command in `./config/CommandLine.php` in order to use it.
+
+When you create a custom command, you can either execute some logic and then call `exit;` to stop the process, 
+or you can return a result and access it anywhere in the framework using `Synful::$command_results` as an array.
+
+**Example**
+
+```php
+. . . 
+$this->name = 'cmd';
+$this->description = 'My Command.';
+$this->required = false;
+$this->alias = 'command';
+
+$this->exec = function ($value) {
+    return $value;
+};
+. . . 
+
+$value = Synful::$commmand_results['cmd'];
+
+```
+
+> Note: The key in `$command_results` will be the `name` property of your command, and never the `alias`.
+
+### Built In Commands
 
 **Usage: ./synful [options]**
 
@@ -38,7 +74,6 @@ Options:
 |-uk|-update-key|[auth_or_id]|Generates a new private key for an API Key.|
 |-w|-white-list-only|[auth_or_id] [value]|Enables or disables the 'White-List Only' Option for the specified key.|
 
-
 #### Firewall Management
 
 |Command|Alias|Parameters|Description|
@@ -47,10 +82,19 @@ Options:
 |-sf|-show-firewall|[auth_or_id]|Lists firewall entries for a specific key.|
 |-uf|-unfirewall-ip|[auth_or_id] [ip]|Removes the firewall entry for the specified ip on the specified key.|
 
+#### Database
 
-#### Other Commands
 |Command|Alias|Parameters|Description|
 |---|---|---|---|
+|-cmi|-create-migration|[name]|Create a database migration.|
+|-cm|-create-model|[name] [database]|Create a database model.|
+|-mi|-migrate|[action]|Run database migrations.|
+
+#### Other Commands
+
+|Command|Alias|Parameters|Description|
+|---|---|---|---|
+|-cc|-create-command|[name]|Create a new command.|
 |-cl|-color|[bool]|Use to enable/disable console color at run time.|
 |-ch|-create-handler|[name]|Creates a request handler with the specified name in src/Synful/RequestHandlers.|
 |-cmw|-create-middleware|[name]|Creates a new Middleware implementation with the specified name in src/Synful/Util/MiddleWare.|
@@ -58,6 +102,5 @@ Options:
 |-ct|-create-tables||Create the default MySql tables for Synful.|
 |-h|-help||Displays usage and descriptions for all comamnd line parameters.|
 |-hc|-hide-config|[bool]|Used to hide config change messages on initialization.|
-|-lsql|-list-sql||Lists the Sql Servers and child databases stored in SqlServers.php|
 |-lrh|-list-request-handlers||List all RequestHandlers currently registered in the System.|
 |-o|-output|[level]|Minimizes output when creating or updating api keys. Must be set first.|
