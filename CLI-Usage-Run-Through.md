@@ -104,3 +104,4 @@ Options:
 |-hc|-hide-config|[bool]|Used to hide config change messages on initialization.|
 |-lrh|-list-request-handlers||List all RequestHandlers currently registered in the System.|
 |-o|-output|[level]|Minimizes output when creating or updating api keys. Must be set first.|
+|-v|-version||Shows the current frameworks version number.|
