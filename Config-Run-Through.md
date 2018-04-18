@@ -18,12 +18,6 @@
 |---|---|
 |registered|A list of classes that should be registered in the System as RequestHandlers.|
 
-### Security.php
-
-|Setting|Effect|
-|---|---|
-|allow_public_requests|If set to `true`, public requests will be allowed on the server. If not, both public and private requests will require API Keys to be accessed.|
-
 ### System.php
 
 |Setting|Effect|
@@ -36,6 +30,6 @@
 |global_middleware|An array of the global middleware to apply to all requests.|
 |serializer|The default serializer to apply to all requests|
 
-### SqlServers.php
+### Databases.php
 
 See [Setting up Synful Databases](https://github.com/nathan-fiscaletti/synful/wiki/2.-Setting-up-Synful-Databases)
