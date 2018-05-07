@@ -99,6 +99,7 @@ Options:
 |-ch|-create-handler|[name]|Creates a request handler with the specified name in src/Synful/App/RequestHandlers.|
 |-cmw|-create-middleware|[name]|Creates a new Middleware implementation with the specified name in src/Synful/App/MiddleWare.|
 |-cs|-create-serializer|[name]|Creates a new Serializer implementation with the specified name in src/Synful/App/Serializers.|
+|-reg|-register|[requesthandler|command][name]|Registers either a Request Handler or a Command in the configurations.|
 |-h|-help||Displays usage and descriptions for all comamnd line parameters.|
 |-hc|-hide-config|[bool]|Used to hide config change messages on initialization.|
 |-lrh|-list-request-handlers||List all RequestHandlers currently registered in the System.|
