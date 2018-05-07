@@ -1,16 +1,16 @@
 > _Note: All configurations are stored in the `config/` folder._
 
-### CommandLine.php
+### CommandLine.json
 |Setting|Effect|
 |---|---|
 |commands|A list of classes that should be registered in the System as commands.|
 
-### RequestHandlers.php
+### RequestHandlers.json
 |Setting|Effect|
 |---|---|
 |registered|A list of classes that should be registered in the System as RequestHandlers.|
 
-### System.php
+### System.json
 
 |Setting|Effect|
 |---|---|
@@ -22,6 +22,6 @@
 |global_middleware|An array of the global middleware to apply to all requests.|
 |serializer|The default serializer to apply to all requests|
 
-### Databases.php
+### Databases.json
 
 See [Setting up Synful Databases](https://github.com/nathan-fiscaletti/synful/wiki/2.-Setting-up-Synful-Databases)
