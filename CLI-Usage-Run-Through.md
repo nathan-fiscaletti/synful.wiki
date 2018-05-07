@@ -1,15 +1,3 @@
-> Note: You can add more commands in `\Synful\Util\CLIParser\Commands`.
-      Once you add a new command, you need to register it in 
-      `./config/CommandLine.php`.
-> ```php
-> return [
->     'commands' => [
->         . . .
->         \Synful\Util\CLIParser\Commands\MyCommand::class,
->     ];
-> ];
-> ```
-
 ### Creating a custom command
 
 You can create your own CLI command by using the following command:
