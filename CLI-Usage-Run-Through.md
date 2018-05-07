@@ -20,7 +20,11 @@ $ ./synful -create-command MyCommand
 
 This will create the custom command in `./src/Synful/App/Commands`. 
 
-> Note: You will need to register the command in `./config/CommandLine.php` in order to use it.
+> Note: You will need to register the command in `./config/CommandLine.json` in order to use it.
+
+```php
+$ ./synful -register command MyCommand
+```
 
 When you create a custom command, you can either execute some logic and then call `exit;` to stop the process, 
 or you can return a result and access it anywhere in the framework using `Synful::$command_results` as an array.
