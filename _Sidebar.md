@@ -1,6 +1,5 @@
-<p align='center'>
-<img src='https://www.image-control.online/image.php?image=https%3A%2F%2Fraw.githubusercontent.com%2Fnathan-
-fiscaletti%2Fsynful%2Fmaster%2FLogo.jpg&width=160&height=209' alt='Synful' />
+<p align="center">
+<img src="https://github.com/nathan-fiscaletti/synful/raw/master/Logo.jpg?raw=true" width="160px" height="209px" alt="Synful" />
 </p>
 
 ---
