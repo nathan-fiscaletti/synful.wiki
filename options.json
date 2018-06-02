@@ -1,0 +1,26 @@
+{
+  "menu": {
+    "item": "{{#levelRepeat}}  {{/levelRepeat}}* [{{{title}}}]({{{link}}})\n",
+    "category": "{{#levelRepeat}}  {{/levelRepeat}}* {{#link}}[{{{title}}}]({{{link}}}){{/link}}{{^link}}{{{title}}}{{/link}}\n{{{subitems}}}",
+    "category-1": "{{{subitems}}}\n"
+  },
+  "rules": {
+    "order": [
+      "Home.md",
+      "1.-Getting-Started.md",
+      "2.-Setting-up-Synful-Databases.md",
+      "3.-Request-Handlers.md",
+      "4.-Sending-Requests.md",
+      "5.-API-Key-Management.md",
+      "6.-Middleware.md",
+      "7.-Serialization.md",
+      "CLI-Usage-Run-Through.md",
+      "Config-Run-Through.md"
+    ]
+  },
+  "separator": ":-",
+  "linkTemplate": "./%s",
+  "menuFile": "_Sidebar.md",
+  "multilang": false,
+  "menuOnly": true
+}
