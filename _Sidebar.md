@@ -5,7 +5,6 @@
 ---
 
   * [Home](./Home)
-  
   * Usage
       * [CLI Usage Run Through](./CLI-Usage-Run-Through)
   * Configuration
