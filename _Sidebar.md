@@ -1,4 +1,4 @@
-<p align="center">
+<br /><p align="center">
 <img src="https://github.com/nathan-fiscaletti/synful/raw/master/Logo.jpg?raw=true" width="160px" height="209px" alt="Synful" />
 </p>
 
