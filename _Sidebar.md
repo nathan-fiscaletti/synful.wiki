@@ -2,8 +2,6 @@
 <img src="https://github.com/nathan-fiscaletti/synful/raw/master/Logo.jpg?raw=true" width="160px" height="209px" alt="Synful" />
 </p>
 
----
-
   * [Home](./Home)
   * Usage
       * [CLI Usage Run Through](./CLI-Usage-Run-Through)
