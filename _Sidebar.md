@@ -5,8 +5,11 @@
 ---
 
   * [Home](./Home)
-  * [CLI Usage Run Through](./CLI-Usage-Run-Through)
-  * [Config Run Through](./Config-Run-Through)
+  
+  * Usage
+      * [CLI Usage Run Through](./CLI-Usage-Run-Through)
+  * Configuration
+      * [Config Run Through](./Config-Run-Through)
   * Implementation
       * [1. Getting Started](./1.-Getting-Started)
       * [2. Setting up Synful Databases](./2.-Setting-up-Synful-Databases)
