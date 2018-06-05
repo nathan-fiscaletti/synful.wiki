@@ -14,8 +14,9 @@ This will create the custom command in `./src/Synful/App/Commands`.
 $ ./synful -register command MyCommand
 ```
 
-When you create a custom command, you can either execute some logic and then call `exit;` to stop the process, 
-or you can return a result and access it anywhere in the framework using `Synful::$command_results` as an array.
+When you create a custom command, you can either execute some logic and then return `parameter_result_halt();` to stop the process, or you can return a result and access it anywhere in the framework using `Synful::$command_results` as an array.
+
+> See [ParameterParser: Example 7: Halting the Parser](https://github.com/nathan-fiscaletti/parameterparser/blob/master/examples/Example7.md)
 
 **Example**
 
