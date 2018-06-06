@@ -10,7 +10,7 @@ Synful is a simple PHP framework that gives you the tools to create a custom web
 
 This wiki represents the latest "Release" of Synful and does not reflect changes currently active in the `master` branch version of the code. It is updated one to two days prior to the release of a new version of the Synful Framework.
 
-Current Documented Version: [v2.0.6](https://github.com/nathan-fiscaletti/synful/releases/tag/v2.0.6)
+Current Documented Version: [v2.0.7](https://github.com/nathan-fiscaletti/synful/releases/tag/v2.0.7)
 
 ---
 
