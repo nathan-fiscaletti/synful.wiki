@@ -50,7 +50,7 @@ Options:
 
 |Command|Alias|Parameters|Description|
 |---|---|---|---|
-|install|||Installs all dependencies for Synful and executes `./synful -ct` to create the default tables. For this to work properly, the default Synful database must already be configured. (See [Setting up Synful Databases](https://github.com/nathan-fiscaletti/synful/wiki/2.-Setting-up-Synful-Databases)|
+|install|||Installs all dependencies for Synful and executes `./synful -ct` to create the default tables. For this to work properly, the default Synful database must already be configured. (See [Database Management](https://github.com/nathan-fiscaletti/synful/wiki/2.-Database-Management)|
 |update|||Updates the dependencies for Synful|
 |vagrant|||If a vagrant environment is already up, this will destroy it. If one is not up, this will bring up a new Vagrant environment|
 
