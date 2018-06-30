@@ -9,7 +9,7 @@
       * [Config Run Through](./Config-Run-Through)
   * Implementation
       * [1. Getting Started](./1.-Getting-Started)
-      * [2. Setting up Synful Databases](./2.-Setting-up-Synful-Databases)
+      * [2. Database Management](./2.-Database-Management)
       * [3. Request Handlers](./3.-Request-Handlers)
       * [4. Sending Requests](./4.-Sending-Requests)
       * [5. API Key Management](./5.-API-Key-Management)
