@@ -24,4 +24,4 @@
 
 ### Databases.json
 
-See [Setting up Synful Databases](https://github.com/nathan-fiscaletti/synful/wiki/2.-Setting-up-Synful-Databases)
+See [Database Management](https://github.com/nathan-fiscaletti/synful/wiki/2.-Database-Management)
