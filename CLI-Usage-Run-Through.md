@@ -58,7 +58,7 @@ Options:
 
 |Command|Alias|Parameters|Description|
 |---|---|---|---|
-|-ck|-create-key|[auth] [name] [security_level] [whitelist_only]|Creates a new API key with the specified information.|
+|-ck|-create-key|[auth] [name] [security_level] [whitelist_only] [rate_limit] [rate_limit_seconds]|Creates a new API key with the specified information.|
 |-dk|-disable-key|[auth_or_id]|Disables a key (making it unable to be used) based on authentication handle or ID.|
 |-ek|-enable-key|[auth_or_id]|Enables a key that has been disabled based on authentication handle or ID.|
 |-lk|-list-keys||Outputs a list of all API Keys.|
