@@ -15,6 +15,7 @@
       * [5. API Key Management](./5.-API-Key-Management)
       * [6. Middleware](./6.-Middleware)
       * [7. Serialization](./7.-Serialization)
+      * [8. Rate Limiting](./8.-Rate-Limiting)
   * [Credits](./Credits)
 <br />
 
