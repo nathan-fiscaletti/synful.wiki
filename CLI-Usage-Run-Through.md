@@ -54,11 +54,11 @@ Options:
 |update|||Updates the dependencies for Synful|
 |vagrant|||If a vagrant environment is already up, this will destroy it. If one is not up, this will bring up a new Vagrant environment|
 
-#### API Key Management
+#### API Key Management (See [API Key Management](https://github.com/nathan-fiscaletti/synful/wiki/5.-API-Key-Management))
 
 |Command|Alias|Parameters|Description|
 |---|---|---|---|
-|-ck|-create-key|[auth] [name] [security_level] [whitelist_only] [rate_limit] [rate_limit_seconds]|Creates a new API key with the specified information.(See [Rate Limiting](https://github.com/nathan-fiscaletti/synful/wiki/8.-Rate-Limiting) and [API Key Management](https://github.com/nathan-fiscaletti/synful/wiki/5.-API-Key-Management))|
+|-ck|-create-key|[auth] [name] [security_level] [whitelist_only] [rate_limit] [rate_limit_seconds]|Creates a new API key with the specified information.(See [Rate Limiting](https://github.com/nathan-fiscaletti/synful/wiki/8.-Rate-Limiting))|
 |-dk|-disable-key|[auth_or_id]|Disables a key (making it unable to be used) based on authentication handle or ID.|
 |-ek|-enable-key|[auth_or_id]|Enables a key that has been disabled based on authentication handle or ID.|
 |-lk|-list-keys||Outputs a list of all API Keys.|
