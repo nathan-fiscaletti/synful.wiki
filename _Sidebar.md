@@ -17,6 +17,7 @@
       * [7. Serialization](./7.-Serialization)
       * [8. Rate Limiting](./8.-Rate-Limiting)
       * [9. Function Libraries](./9.-Custom-Function-Libraries)
+      * [10. CORS](./10.-CORS)
   * [Credits](./Credits)
 <br />
 
