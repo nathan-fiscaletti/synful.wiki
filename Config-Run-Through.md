@@ -25,7 +25,8 @@ You can add more configuration files as custom configs using JSON files. When yo
 
 Accessing the config
 ```php
-echo 'Readable Nickname: '.sf_conf('users.john.nicknames.0.readable');
+echo 'Name: '.sf_conf('users.john.name').PHP_EOL;
+echo 'Readable Nickname: '.sf_conf('users.john.nicknames.0.readable').PHP_EOL;
 ```
 
 ---
