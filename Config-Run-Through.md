@@ -8,7 +8,7 @@ You can add more configuration files as custom configs using JSON files. When yo
 
 **Exampe**
 
-`Users.json`
+`config/Users.json`
 ```json
 {
     "john": {
