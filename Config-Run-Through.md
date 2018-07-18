@@ -27,6 +27,7 @@
 ### Rate.json 
 > (See [Rate Limiting](https://github.com/nathan-fiscaletti/synful/wiki/8.-Rate-Limiting))
 |Setting|Effect|
+
 |---|---|
 |global|If set to `true`, rate limiting will be applied on a global scale using the global_rate_limit.|
 |per_key|If set to `true`, rate limiting will be applied on a per-API Key basis.|
