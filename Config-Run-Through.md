@@ -24,7 +24,8 @@
 |cors_enabled|If set to true, cross origin resources sharing will be enabled. (See [CORS](https://github.com/nathan-fiscaletti/synful/wiki/10.-CORS))|
 |cors_domains|The domains allowed to use cross origin resource sharing.|
 
-### Rate.json (See [Rate Limiting](https://github.com/nathan-fiscaletti/synful/wiki/8.-Rate-Limiting))
+### Rate.json 
+> (See [Rate Limiting](https://github.com/nathan-fiscaletti/synful/wiki/8.-Rate-Limiting))
 |Setting|Effect|
 |---|---|
 |global|If set to `true`, rate limiting will be applied on a global scale using the global_rate_limit.|
