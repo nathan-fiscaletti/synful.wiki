@@ -1,4 +1,36 @@
-> _Note: All configurations are stored in the `config/` folder._
+All Synful configuration files are stored in the `config/` folder.
+
+---
+
+## Custom Configurations
+
+You can add more configuration files as custom configs using JSON files. When you add a custom configuration file, you can access it using `sf_conf('filename.path.to.var');`. The filename part of the path needs to be all lower case.
+
+**Exampe**
+
+`Users.json`
+```json
+{
+    "john": {
+        "name": "John",
+        "nicknames": [
+            {
+                "nick_id": 0,
+                "readable": "Johnny"
+            }
+        ]
+    }
+}
+```
+
+Accessing the config
+```php
+echo 'Readable Nickname: '.sf_conf('users.john.nicknames.0.readable');
+```
+
+---
+
+## Synful Configurations
 
 ### CommandLine.json
 |Setting|Effect|
