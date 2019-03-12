@@ -18,6 +18,7 @@
       * [8. Rate Limiting](./8.-Rate-Limiting)
       * [9. Function Libraries](./9.-Custom-Function-Libraries)
       * [10. CORS](./10.-CORS)
+      * [11. Downloads](./11.-Downloads)
   * [Credits](./Credits)
 <br />
 
